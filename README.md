@@ -4,6 +4,7 @@ A few vibe-coded scripts for cleaning up Non-English and Multi-Language video fi
 These scripts were created by Claude via Sonnet 5.6.
 
 All the scripts are designed to work together, sharing .txt, .json, and .log files, and should all be saved to the same folder.
+
 Prerequisites - Python 3.8 or higher, FFmpeg, read/write access to your movie folder(s). Additionally, the scripts expect you to have your movies in individual folders all contained in a general Movies folder (as that is the recommended layout for a Plex movie library), though the exact naming scheme shouldn't matter, as they pull your movies' file names and sub-folders from Radarr directly.
 
 To use, simply run radarr_menu.sh, and select an option. Additionally, each script can be run standalone. Each one that would change files has a --dry-run option to display potential changes, and if a change would be made it creates a backup of the original file in the same folder (appended with a .backup extension) unless a backup already exists. If you want to restore the backup, simply delete the modified file, and rename the backup to remove the .backup extension. Some scripts also have a --limit option, if for some reason you want them to only act on the first few movies (for example, --limit 4 will only handle the first four movies), not counting skipped movies.
